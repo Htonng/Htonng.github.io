@@ -1,332 +1,180 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Htonng | Developer & Composer</title>
-    <!-- 使用头像作为网页标签图标 -->
-    <link rel="icon" href="https://s2.loli.net/2025/09/14/jrRMS3t17vnyXBe.jpg" type="image/jpeg">
-    <link rel="apple-touch-icon" href="https://s2.loli.net/2025/09/14/jrRMS3t17vnyXBe.jpg">
-    <!-- 引入 FontAwesome 图标库 -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="stylesheet" href="style.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400..700;1,400..700&family=Google+Sans:ital,opsz,wght,GRAD@0,17..18,400..700,200;1,17..18,400..700,200&family=Noto+Sans+SC:wght@100..900&display=swap" rel="stylesheet">
-    
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Htonng — 写曲、写代码、拆电脑</title>
+<meta name="description" content="Htonng 的个人主页：在 FL Studio 里写曲，在 Minecraft 里搭自动化，在桌面上拆电脑。">
+<meta name="theme-color" content="#ECEDEF">
+<link rel="icon" href="https://s2.loli.net/2025/09/14/jrRMS3t17vnyXBe.jpg" type="image/jpeg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@600;900&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
-    <!-- 滚动进度条 -->
-    <div id="scroll-progress" role="progressbar" aria-label="页面阅读进度"></div>
+<a class="skip" href="#main">跳到主要内容</a>
 
-    <!-- 导航栏 -->
-    <nav class="navbar">
-        <div class="logo">&lt;Htonng /&gt;</div>
-        <!-- Mobile menu toggle -->
-        <ul class="nav-links">
-            <li><a href="#home">首页</a></li>
-            <li><a href="#about">关于我</a></li>
-            <li><a href="#projects">项目</a></li>
-            <li><a href="#music">音乐创作</a></li>
-            <li><a href="#servers">Minecraft服务器</a></li>
-            <li><a href="blog/index.html">博客</a></li>
-            <!-- 修改为 QQ 群链接 -->
-            <li><a href="https://qm.qq.com/q/w76rIvt0Pu" target="_blank" class="btn-contact"><i class="fas fa-user-plus"></i> 加入社群</a></li>
-        </ul>
-        <!-- 右侧操作区：深色模式 + 汉堡菜单 -->
-        <div class="nav-actions">
-            <button id="theme-toggle" class="theme-toggle-btn" aria-label="切换深色模式" title="切换深色模式">
-                <i class="fas fa-moon"></i>
-            </button>
-            <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false"><i class="fas fa-bars"></i></button>
+<div class="nav-wrap" id="navWrap">
+  <nav class="nav" aria-label="主导航">
+    <b><a href="#home">Htonng</a></b>
+    <ul>
+      <li><a href="#about">关于</a></li>
+      <li><a href="#projects">项目</a></li>
+      <li><a href="#music">音乐</a></li>
+      <li><a href="#servers">服务器</a></li>
+      <li><a href="blog/index.html">博客</a></li>
+      <li><a href="#contact">联系</a></li>
+    </ul>
+    <button id="theme" type="button" aria-label="切换深浅色">深色</button>
+  </nav>
+</div>
+
+<header class="hero" id="home">
+  <div class="hero-main">
+    <div class="hero-copy">
+      <p class="eyebrow"><span class="pulse" aria-hidden="true"></span>Htonng · 17 岁 · 学生 / 折腾者</p>
+      <h1>把东西拆开，<br>再<em>好好</em>装回去。</h1>
+      <p class="hero-lead">在 FL Studio 里写曲，在 Minecraft 里搭自动化，在桌面上拆电脑。喜欢弄明白一样东西是怎么转起来的，然后让它转得更好。</p>
+      <div class="hero-actions">
+        <a class="btn btn-solid" href="#projects">看看我在做什么 <span aria-hidden="true">→</span></a>
+        <a class="btn btn-ghost" href="#music">听我的曲子</a>
+      </div>
+      <ul class="hero-links">
+        <li><a href="#servers">加入服务器</a></li>
+        <li><a href="blog/index.html">读博客</a></li>
+        <li><a href="#contact">联系我</a></li>
+      </ul>
+    </div>
+
+    <aside class="hero-card" aria-label="个人名片">
+      <div class="card-top">
+        <img src="https://s2.loli.net/2025/09/14/jrRMS3t17vnyXBe.jpg" alt="Htonng 的头像" width="72" height="72">
+        <div class="card-id">
+          <strong>Htonng</strong>
+          <span>Developer · Composer · Tinkerer</span>
         </div>
-    </nav>
+      </div>
+      <dl class="card-list">
+        <div><dt>作曲</dt><dd>FL Studio · 交响</dd></div>
+        <div><dt>游戏</dt><dd>Minecraft · 生电 &amp; 机械动力</dd></div>
+        <div><dt>折腾</dt><dd>Linux · 装机 · 写代码</dd></div>
+      </dl>
+      <a class="card-now" href="#music">
+        <span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+        <span class="now-text"><small>最近在做</small>STARS / Spring — 两首 Demo</span>
+        <span class="now-arrow" aria-hidden="true">↗</span>
+      </a>
+    </aside>
+  </div>
 
-    <!-- 遮罩（移动菜单打开时显示） -->
-    <div class="nav-overlay" aria-hidden="true"></div>
+  <div class="hero-foot" aria-hidden="true">
+    <span>向下滚动 ↓</span>
+    <span>FL Studio · Minecraft · Linux · Hardware</span>
+  </div>
+</header>
 
-    <!-- Hero 区域 - 重新排版版 -->
-    <header id="home" class="hero">
-        <!-- 装饰光晕 -->
-        <div class="hero-glow" aria-hidden="true"></div>
-        <div class="hero-glow-2" aria-hidden="true"></div>
-        <!-- 将背景大字放到 hero 容器下，使其不随 .hero-content 平移 -->
-        <div class="bg-words">
-            <span class="word big-word" style="--i:3;">HARDWARE</span>
-            <span class="word big-word" style="--i:2;">MUSIC</span>
-            <span class="word big-word" style="--i:1;">CODE</span>
-            <span class="word big-word" style="--i:4;">SERVER</span>
-            <span class="word big-word" style="--i:5;">AUTOMATION</span>
-        </div>
-        <div class="hero-content">
-            <!-- 左侧：头像与核心介绍 -->
-            <div class="profile-section">
-                <div class="avatar-container">
-                    <img src="https://s2.loli.net/2025/09/14/jrRMS3t17vnyXBe.jpg" alt="Htonng Avatar" class="hero-avatar">
-                </div>
-                <h1 class="profile-name">&lt;Htonng /&gt;</h1>
-                <p class="profile-tagline">Developer | Composer | Tinkerer</p>
-            </div>
+<main id="main">
+<section class="about" id="about">
+  <h2>关于</h2>
+  <div>
+    <p class="lead" data-reveal>我是一名高中生，喜欢把东西拆开再装好：电脑是，音乐是，红石机器也是。</p>
+    <div class="facts">
+      <div data-reveal style="--d:0"><h3>Linux 与命令行</h3><p>热衷探索各种 Linux 发行版，享受命令行带来的掌控感。</p></div>
+      <div data-reveal style="--d:1"><h3>编程</h3><p>从 Python 到 Web 开发，代码是我表达逻辑的方式。</p></div>
+      <div data-reveal style="--d:2"><h3>红石与机械</h3><p>运营生电和机械动力服，做全自动工厂与传动流水线。</p></div>
+      <div data-reveal style="--d:3"><h3>硬件</h3><p>拆解、组装，享受从零开始装一台电脑的乐趣。</p></div>
+    </div>
+  </div>
+</section>
 
-            <!-- 右侧：动态背景文字与行动呼吁 -->
-            <div class="text-section">
-                <h1 class="typing-text">你好，我是 Htonng</h1>
-                <p class="hero-desc">
-                    17 岁高中生，喜欢捣鼓电脑软硬件，在 FL Studio 作曲<br>
-                    在 Minecraft 服务器构建自动化世界。
-                </p>
+<section class="projects" id="projects">
+  <h2 data-reveal>项目</h2>
+  <div class="rows" id="rows">
+    <div class="row ghost" id="repoLoading" aria-hidden="true">
+      <h3>GitHub 项目</h3>
+      <p>正在读取仓库列表…</p>
+      <small>GitHub API</small>
+      <span>加载中</span>
+    </div>
+    <a class="row" href="#servers" data-reveal style="--d:1">
+      <h3>Minecraft 服务器</h3>
+      <p>生电科技服与机械动力模组服，全自动红石工厂与机械传动流水线。</p>
+      <small>Spigot / Create / Redstone</small>
+      <span>详情</span>
+    </a>
+    <a class="row" href="#music" data-reveal style="--d:2">
+      <h3>FL Studio 作品</h3>
+      <p>交响乐作品，用旋律记录灵感与情绪。</p>
+      <small>FL Studio · 交响</small>
+      <span>试听</span>
+    </a>
+  </div>
+</section>
 
-                <div class="cta-group">
-                    <a href="blog/index.html" class="btn btn-primary"><i class="fas fa-book-open" aria-hidden="true"></i> 进入博客 <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
-                    <a href="#servers" class="btn btn-secondary"><i class="fab fa-minecraft"></i> 加入服务器</a>
-                </div>
-            </div>
-        </div>
-    </header>
+<section class="music" id="music">
+  <h2 data-reveal>FL Studio</h2>
+  <p class="sub" data-reveal>两首 Demo。点播放键试听，点波形可以跳到任意位置。</p>
 
+  <article class="track" data-id="stars" data-src="assets/music/stars.mp3" data-dur="37.9" data-reveal>
+    <button class="play" type="button" aria-label="播放 STARS"><svg class="pl" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4l13 8-13 8z"/></svg><svg class="pa" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg></button>
+    <div class="body">
+      <h3>STARS</h3>
+      <p class="meta">交响</p>
+      <canvas aria-label="STARS 波形，点击跳转"></canvas>
+      <div class="foot"><span class="time">0:00 / 0:38</span><p class="desc">灵感来源于深夜敲完代码，抬头仰望星空时看到的无尽星河。用交响的编制铺开整片夜空，让旋律更贴近内心的感受。</p></div>
+    </div>
+  </article>
 
-    <!-- 关于我 & 技能 -->
-    <section id="about" class="container section">
-        <h2><i class="fas fa-user-astronaut"></i> 关于我</h2>
-        <div class="cards-grid">
-            <div class="card skill-card">
-                <i class="fab fa-linux"></i>
-                <h3>Linux & System</h3>
-                <p>热衷于探索各种 Linux 发行版，喜欢捣鼓电脑硬件，享受命令行带来的掌控感。</p>
-                <div class="skill-bar"><div class="skill-fill" style="width: 75%;" data-label="熟练"></div></div>
-            </div>
-            <div class="card skill-card">
-                <i class="fas fa-code"></i>
-                <h3>Programming</h3>
-                <p>正在探索多种编程语言。从 Python 到 Web 开发，代码是我表达逻辑的语言。</p>
-                <div class="skill-bar"><div class="skill-fill" style="width: 60%;" data-label="进阶中"></div></div>
-            </div>
-            <div class="card skill-card">
-                <i class="fas fa-cube"></i>
-                <h3>Minecraft Server</h3>
-                <p>我的世界服务器管理员。目前运营着生电和机械动力服，欢迎来我的服务器做建筑或红石。</p>
-                <div class="skill-bar"><div class="skill-fill" style="width: 85%;" data-label="精通"></div></div>
-            </div>
-            <div class="card skill-card">
-                <i class="fas fa-computer"></i>
-                <h3>Hardware</h3>
-                <p>热衷于探索各种硬件设备，喜欢拆解和组装电脑，享受从零开始组装硬件的乐趣。</p>
-                <div class="skill-bar"><div class="skill-fill" style="width: 70%;" data-label="擅长"></div></div>
-            </div>
-        </div>
-    </section>
+  <article class="track" data-id="spring" data-src="assets/music/spring.mp3" data-dur="37.5" data-reveal style="--d:1">
+    <button class="play" type="button" aria-label="播放 Spring"><svg class="pl" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4l13 8-13 8z"/></svg><svg class="pa" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg></button>
+    <div class="body">
+      <h3>Spring</h3>
+      <p class="meta">交响</p>
+      <canvas aria-label="Spring 波形，点击跳转"></canvas>
+      <div class="foot"><span class="time">0:00 / 0:38</span><p class="desc">春天早晨创作的曲子，灵感来自清晨的鸟鸣。我把自然的旋律和灵动的节奏结合，做出一种独特的交响体验。</p></div>
+    </div>
+  </article>
+</section>
 
-    <!-- 项目作品展示 -->
-    <section id="projects" class="container section">
-        <h2><i class="fas fa-rocket"></i> 项目作品</h2>
-        <div class="projects-grid">
-            <div class="project-card">
-                <div class="project-icon">
-                    <i class="fas fa-blog"></i>
-                </div>
-                <div class="project-body">
-                    <h3>个人博客系统</h3>
-                    <p>基于 Hexo 搭建的静态博客，使用 Vivia 主题，记录技术教程与生活随笔。</p>
-                    <div class="project-tech">
-                        <span class="tech-tag">Hexo</span>
-                        <span class="tech-tag">Node.js</span>
-                        <span class="tech-tag">EJS</span>
-                    </div>
-                    <a href="blog/index.html" class="project-link">前往浏览 <i class="fas fa-arrow-right"></i></a>
-                </div>
-            </div>
+<section class="servers" id="servers">
+  <h2 data-reveal>Minecraft 服务器</h2>
+  <div class="server" data-reveal>
+    <div class="shots" data-alt="生电服预览图" data-images="assets/生电展示图/01.jpg|assets/生电展示图/02.jpg|assets/生电展示图/03.jpg"></div>
+    <div class="s-text"><h3>生电 &amp; 养老服</h3><p>红石科技、全自动工厂和复杂的自动化系统。</p><a class="join" href="https://qm.qq.com/q/w76rIvt0Pu" target="_blank" rel="noopener">加入 QQ 群</a></div>
+  </div>
+  <div class="server r" data-reveal>
+    <div class="shots" data-alt="机械动力服预览图" data-images="assets/机械动力展示图/01.png|assets/机械动力展示图/02.png|assets/机械动力展示图/03.png"></div>
+    <div class="s-text"><h3>机械动力服</h3><p>流水线、传动、自动化运输和大型机器建设。</p><a class="join" href="https://qm.qq.com/q/w76rIvt0Pu" target="_blank" rel="noopener">加入 QQ 群</a></div>
+  </div>
+</section>
 
-            <div class="project-card">
-                <div class="project-icon">
-                    <i class="fas fa-cubes"></i>
-                </div>
-                <div class="project-body">
-                    <h3>Minecraft 服务器集群</h3>
-                    <p>运营生电科技服与机械动力模组服，构建全自动红石工厂与机械传动流水线。</p>
-                    <div class="project-tech">
-                        <span class="tech-tag">Spigot</span>
-                        <span class="tech-tag">Create Mod</span>
-                        <span class="tech-tag">Redstone</span>
-                    </div>
-                    <a href="#servers" class="project-link">了解详情 <i class="fas fa-arrow-right"></i></a>
-                </div>
-            </div>
+<section class="blog" id="blog">
+  <div data-reveal>
+    <h2>博客</h2>
+    <p class="in">项目进展、服务器运营日志、红石与机械动力的创作记录，以及音乐和硬件的心得。</p>
+    <a class="more" href="blog/index.html">查看全部文章</a>
+  </div>
+  <div class="posts" id="posts" aria-live="polite"><p class="in">加载中…</p></div>
+</section>
+</main>
 
-            <div class="project-card">
-                <div class="project-icon">
-                    <i class="fas fa-music"></i>
-                </div>
-                <div class="project-body">
-                    <h3>FL Studio 音乐创作</h3>
-                    <p>在 FL Studio 中制作 Lo-Fi、J-Pop 与交响乐，用旋律记录灵感与情绪。</p>
-                    <div class="project-tech">
-                        <span class="tech-tag">FL Studio</span>
-                        <span class="tech-tag">Lo-Fi</span>
-                        <span class="tech-tag">Orchestral</span>
-                    </div>
-                    <a href="#music" class="project-link">试听作品 <i class="fas fa-arrow-right"></i></a>
-                </div>
-            </div>
+<footer class="contact" id="contact">
+  <p>想聊项目，或者一起玩 Minecraft，写邮件给我：</p>
+  <div class="mail-row" data-reveal>
+    <a class="mail" href="mailto:xuanfish233@gmail.com">xuanfish233@gmail.com</a>
+    <button class="copy" type="button" data-copy="xuanfish233@gmail.com">复制邮箱</button>
+  </div>
+  <div class="links">
+    <a href="https://github.com/Htonng" target="_blank" rel="noopener"><span>GitHub</span>@Htonng</a>
+    <a href="https://space.bilibili.com/634850101" target="_blank" rel="noopener"><span>Bilibili</span>Htonng</a>
+    <a href="https://qm.qq.com/q/w76rIvt0Pu" target="_blank" rel="noopener"><span>QQ 群</span>826673617</a>
+  </div>
+  <div class="foot"><span>© 2026 Htonng</span><a href="#home">回到顶部 ↑</a></div>
+</footer>
 
-            <div class="project-card">
-                <div class="project-icon">
-                    <i class="fas fa-laptop-code"></i>
-                </div>
-                <div class="project-body">
-                    <h3>个人主页</h3>
-                    <p>采用 Apple 极简风格设计，包含打字机动画、轮播图、滚动渐入等交互效果。</p>
-                    <div class="project-tech">
-                        <span class="tech-tag">HTML/CSS</span>
-                        <span class="tech-tag">JavaScript</span>
-                        <span class="tech-tag">IntersectionObserver</span>
-                    </div>
-                    <a href="https://github.com/Htonng" target="_blank" class="project-link">查看源码 <i class="fab fa-github"></i></a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- 音乐作品 (FL Studio) -->
-    <section id="music" class="container section bg-dark">
-        <h2><i class="fas fa-compact-disc"></i> FL Studio 创作</h2>
-        
-        <!-- 修改后的音乐列表 -->
-        <div class="music-list">
-            <!-- 曲目 1 -->
-            <div class="song-item">
-                <div class="track-info">
-                    <span class="status">🎼 DEMO</span>
-                    <h3>⭐STARS</h3>
-                    <p style="color: #86868B; font-size: 0.9em;">Lo-Fi / jpop • 02:15</p>
-                    <!-- 文字描述 -->
-                    <div class="track-desc">
-                        <i class="fas fa-music"></i> 灵感来源于深夜在敲完代码，抬头仰望星空时，看到的无尽星河。希望这首曲子能带给你宁静与思考。在jpop的律动中，加入了Lo-Fi的元素，让旋律更贴近内心的感受。
-                    </div>
-                </div>
-            </div>
-
-            <!-- 曲目 2 -->
-            <div class="song-item">
-                <div class="track-info">
-                    <span class="status">🎼 DEMO</span>
-                    <h3>Spring</h3>
-                    <p style="color: #86868B; font-size: 0.9em;">交响 • 1:23</p>
-                    <!-- 文字描述 -->
-                    <div class="track-desc">
-                        <i class="fas fa-cogs"></i> 这首曲子是我在春天的早晨创作的，灵感来自于早晨鸟儿的声音。我尝试将自然的旋律与灵动的节奏结合，创造出一种独特的交响体验。
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-
-    <!-- Minecraft 服务器 -->
-    <section id="servers" class="container section">
-        <h2><img class="section-icon" src="assets/mc-icon.png" alt="Minecraft Icon"> Minecraft服务器</h2>
-
-        <!-- 修改为 QQ 群链接 -->
-        <div class="server-card">
-            <div class="server-preview server-carousel" data-images="assets/生电展示图/01.jpg|assets/生电展示图/02.jpg|assets/生电展示图/03.jpg" data-alt="生电服预览图"></div>
-            <div class="server-info">
-                <h3><i class="fas fa-bolt"></i> 生电&养老服 (Redstone Tech)</h3>
-                <p>专注于红石科技、全自动工厂和复杂的自动化系统。<br>👉 <strong>加入 QQ 群：826673617</strong></p>
-                <a href="https://qm.qq.com/q/w76rIvt0Pu" target="_blank" class="btn btn-join">加入 QQ 群</a>
-            </div>
-        </div>
-
-        <!-- 修改为 QQ 群链接 -->
-        <div class="server-card">
-            <div class="server-preview server-carousel" data-images="assets/机械动力展示图/01.png|assets/机械动力展示图/02.png|assets/机械动力展示图/03.png" data-alt="机械动力服预览图"></div>
-            <div class="server-info">
-                <h3><i class="fas fa-gears"></i> 机械动力服 (Create)</h3>
-                <p>专注于流水线、传动、自动化运输和大型机器建设。<br>👉 <strong>加入 QQ 群：826673617</strong></p>
-                <a href="https://qm.qq.com/q/w76rIvt0Pu" target="_blank" class="btn btn-join">加入 QQ 群</a>
-            </div>
-        </div>
-    </section>
-
-    <!-- 博客页（简介 + 最新文章） -->
-    <section id="blog" class="container section bg-dark">
-        <h2><i class="fas fa-blog"></i> 欢迎来到我的博客</h2>
-        <div class="blog-card">
-            <p>在这里分享最新项目、服务器运营日志、红石与机械动力创作记录，以及音乐与硬件探索心得。</p>
-            <p>计划发布教程、创意灵感和实用技巧，内容会持续更新 — 如果感兴趣，欢迎点击下方前往完整博客页面阅读与留言。</p>
-        </div>
-
-        <!-- 最新文章动态加载区域 -->
-        <div class="latest-posts-section">
-            <h3 class="section-subtitle"><i class="fas fa-newspaper"></i> 最新文章</h3>
-            <div id="latest-posts" class="latest-posts-list">
-                <!-- 由 JavaScript 动态加载 -->
-                <div class="loading-posts">
-                    <i class="fas fa-spinner fa-spin"></i> 加载中...
-                </div>
-            </div>
-            <div class="btn-container">
-                <a href="blog/index.html" class="btn btn-primary"><i class="fas fa-book-open" aria-hidden="true"></i> 查看全部文章 <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
-            </div>
-        </div>
-    </section>
-
-    <!-- 联系我 -->
-    <section id="contact" class="container section">
-        <h2><i class="fas fa-paper-plane"></i> 与我联系</h2>
-        <div class="contact-content">
-            <p class="contact-intro">如果你对我的项目感兴趣，或者想一起玩 Minecraft，欢迎通过以下方式找到我：</p>
-            <div class="contact-grid">
-                <a href="mailto:xuanfish233@gmail.com" class="contact-item">
-                    <i class="fas fa-envelope"></i>
-                    <span class="contact-label">电子邮箱</span>
-                    <span class="contact-detail">xuanfish233@gmail.com</span>
-                </a>
-                <a href="https://github.com/Htonng" target="_blank" class="contact-item">
-                    <i class="fab fa-github"></i>
-                    <span class="contact-label">GitHub</span>
-                    <span class="contact-detail">@Htonng</span>
-                </a>
-                <a href="https://space.bilibili.com/634850101" target="_blank" class="contact-item">
-                    <i class="fab fa-bilibili"></i>
-                    <span class="contact-label">Bilibili</span>
-                    <span class="contact-detail">Htonng</span>
-                </a>
-                <a href="https://qm.qq.com/q/w76rIvt0Pu" target="_blank" class="contact-item">
-                    <i class="fab fa-qq"></i>
-                    <span class="contact-label">QQ 群</span>
-                    <span class="contact-detail">826673617</span>
-                </a>
-            </div>
-        </div>
-    </section>
-
-    <!-- 页脚 -->
-    <footer class="footer">
-        <div class="footer-content">
-            <div class="footer-brand">
-                <span class="footer-logo">&lt;Htonng /&gt;</span>
-                <p>Developer · Composer · Tinkerer</p>
-            </div>
-            <div class="footer-links">
-                <a href="#home">首页</a>
-                <a href="#about">关于</a>
-                <a href="#projects">项目</a>
-                <a href="blog/index.html">博客</a>
-            </div>
-            <div class="socials">
-                <a href="https://github.com/Htonng" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
-                <a href="https://space.bilibili.com/634850101" target="_blank" aria-label="Bilibili"><i class="fab fa-bilibili"></i></a>
-                <a href="https://qm.qq.com/q/w76rIvt0Pu" target="_blank" aria-label="QQ群"><i class="fab fa-qq"></i></a>
-            </div>
-            <p class="footer-copy">&copy; 2026 Htonng. All Rights Reserved.</p>
-        </div>
-    </footer>
-
-    <!-- 返回顶部按钮 -->
-    <button id="back-to-top" aria-label="返回顶部" title="返回顶部">
-        <i class="fas fa-arrow-up"></i>
-    </button>
-
-    <!-- 脚本引用 -->
-    <script src="script.js"></script>
+<script src="assets/music/peaks.js"></script>
+<script src="script.js"></script>
 </body>
 </html>
